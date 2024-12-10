@@ -1,5 +1,3 @@
-# Installing LinguaCraft
-
 ## Prerequisites
 
 Ensure you have Python **3.6** or higher installed. You can check your Python version with:
